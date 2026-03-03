@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 62 · court date tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>
+            Court date tracker
+            <span>governance</span>
+        </h1>
+        <div class="sub">
+            never miss an appearance — reminders & preparation checklist
+        </div>
+
+        <!-- add new court date -->
+        <div class="add-panel">
+            <div class="form-row">
+                <div class="field">
+                    <label>case name</label>
+                    <input type="text" id="caseName" placeholder="e.g. State vs. Doe">
+                </div>
+                <div class="field">
+                    <label>date & time</label>
+                    <input type="datetime-local" id="caseDate" step="60">
+                </div>
+                <div class="field">
+                    <label>location</label>
+                    <input type="text" id="location" placeholder="Courtroom 3B">
+                </div>
+                <div class="field full">
+                    <label>notes</label>
+                    <textarea id="notes" placeholder="Judge, case number, etc."></textarea>
+                </div>
+                <button class="btn" id="addBtn">add court date</button>
+            </div>
+        </div>
+
+        <!-- list of court dates -->
+        <div id="datesContainer" class="dates-list">
+            <!-- dynamic -->
+        </div>
+
+        <div class="footer-note">
+            day 62 of #90DaysChallenge — stay prepared, stay on time
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
